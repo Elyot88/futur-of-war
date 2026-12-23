@@ -1,0 +1,16 @@
+FUTUR OF WAR - crédits et licences
+
+Moteur
+Futur of War uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+Les autres composants tiers du dossier Engine sont fournis avec Unreal Engine (voir NOTICES.txt dans le dossier du jeu).
+
+Police
+Barlow Condensed, Copyright 2017 The Barlow Project Authors, licence SIL Open Font License 1.1 (texte complet dans OFL.txt).
+
+Sons
+Interface : « Interface Sounds » de Kenney (www.kenney.nl), licence CC0 1.0.
+Armes et explosions : « The Free Firearm Sound Library » de Ben Jaszczak, Brian Nelson, Kevin Heras et Matthew Nanney (https://opengameart.org/content/the-free-firearm-sound-library), licence CC0 1.0. Sons retravaillés pour le jeu.
+Moteurs, drones, avion, hélicoptère et ambiance : sons de synthèse créés pour le jeu.
+
+Modèles 3D, icônes et images
+Créés pour le jeu.
